@@ -1,12 +1,74 @@
 ![](https://komarev.com/ghpvc/?username=prahlad122&color=blue)
  
 # 💫 About Me:
-Hey, this is Prahlad Nishad.<br>
-I am a Full-Stack Web Developer with strong expertise in the MERN Stack (React, Node.js, Express.js, and MongoDB).<br>
-Experienced in building real-world full-stack web applications using modern web technologies.<br>
-**Smart Complaint Classification System for Municipal Corporation** – An AI-powered municipal grievance management platform that classifies complaints automatically, provides real-time notification updates, complaint tracking, and streamlines issue resolution for citizens and administrators.<br>
-**Task Management Platform** – A full-stack task management application that enables users to create, organize, assign, update, and track tasks with secure authentication and role-based access.<br>
-Hands-on experience in developing REST APIs and working with databases such as MongoDB and SQL.<br>
+Hey, I'm Prahlad Nishad 👋
+
+I'm a Full-Stack Web Developer experienced in building scalable, real-world web applications using modern technologies, including React, Next.js, Node.js, Express.js, TypeScript, MongoDB, and PostgreSQL.
+
+I enjoy designing REST APIs, developing backend architectures, working with relational and NoSQL databases, and building complete end-to-end applications.
+
+🚀 Featured Projects
+
+1. TalkPDF – AI-Powered PDF Chatbot
+
+An AI-powered document interaction platform that allows users to upload PDF documents, process their content, and ask questions to receive contextual answers using AI.
+
+PDF upload, text extraction, and intelligent document processing.
+
+AI-powered question answering using Google Gemini.
+
+Document embeddings and semantic search using PostgreSQL and pgvector.
+
+Secure authentication using JWT and HTTP-only cookies.
+
+Cloud-based PDF storage using Cloudflare R2.
+
+Tech Stack: Next.js, TypeScript, Node.js, Express.js, PostgreSQL, Prisma, Gemini AI, pgvector, Cloudflare R2.
+
+2. Motova – Multi-Vendor Motorcycle Marketplace & Repair Platform
+
+A multi-vendor marketplace and repair management platform designed to connect customers, vendors/partners, and administrators through a centralized system.
+
+Role-based authentication and access control.
+
+Vendor and partner management.
+
+Product catalog and inventory management.
+
+Repair request management and workflow tracking.
+
+Admin-controlled operations and quotation management.
+
+Relational database architecture using PostgreSQL and Prisma.
+
+Tech Stack: Next.js, React, TypeScript, Node.js, Express.js, PostgreSQL, Prisma, Tailwind CSS.
+
+3. Smart Complaint Classification System for Municipal Corporation
+
+An AI-powered municipal grievance management platform that automatically classifies complaints, provides real-time notification updates, enables complaint tracking, and streamlines issue resolution for citizens and administrators.
+
+Tech Stack: React.js, Node.js, Express.js, MongoDB, Python, spaCy, Flask.
+
+4. Task Management Platform
+
+A full-stack task management application that enables users to create, organize, assign, update, and track tasks with secure authentication and role-based access control.
+
+Tech Stack: React.js, Node.js, Express.js, MongoDB, JWT.
+
+💡 Areas of Interest
+
+Full-Stack Web Development
+
+Backend Development & REST API Design
+
+Database Design and Management
+
+AI Integration and Generative AI
+
+Data Structures and Algorithms
+
+Scalable Application Architecture
+
 Strong problem-solving skills with consistent practice in Data Structures and Algorithms.
 
 

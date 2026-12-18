@@ -47,7 +47,7 @@ Tech Stack: Next.js, React, TypeScript, Node.js, Express.js, PostgreSQL, Prisma,
 
 An AI-powered municipal grievance management platform that automatically classifies complaints, provides real-time notification updates, enables complaint tracking, and streamlines issue resolution for citizens and administrators.
 
-Tech Stack: React.js, Node.js, Express.js, MongoDB, Python, spaCy, Flask.
+Tech Stack: React.js, Node.js, Express.js, MongoDB.
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/prahlad-nishad-2898550abc) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/prahlad49591304) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:prahlad2898@gmail.com) 
 
